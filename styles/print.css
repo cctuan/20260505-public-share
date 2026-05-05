@@ -1,0 +1,48 @@
+/* ==========================================================================
+   print.css — Print / PDF export rules
+   Each slide becomes one 16:9 landscape page.
+   ========================================================================== */
+
+@page {
+  size: 1920px 1080px;
+  margin: 0;
+}
+
+@media print {
+  html, body {
+    background: #fff !important;
+    width: 1920px;
+    height: auto;
+  }
+
+  body { background: var(--bg-page) !important; }
+
+  .deck { display: block; width: 1920px; height: auto; overflow: visible; }
+  .slide-wrapper { transform: none !important; width: 1920px; height: 1080px; position: relative; }
+
+  .slide {
+    display: flex !important;
+    flex-direction: column !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 1920px !important;
+    height: 1080px !important;
+    page-break-after: always;
+    break-after: page;
+    margin: 0 !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .slide:last-of-type { page-break-after: auto; break-after: auto; }
+
+  .speaker-note,
+  .hud,
+  .help-overlay,
+  .toolbar { display: none !important; }
+
+  /* Force colors */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

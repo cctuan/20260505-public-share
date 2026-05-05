@@ -1,0 +1,6 @@
+.DS_Store
+.omc/
+_screenshots/
+.env
+.env.*
+*.local

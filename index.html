@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>一人公司的 AI 真相 — 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css?v=20260504-merge-demo-a" />
+  <link rel="stylesheet" href="styles/print.css" media="print" />
+</head>
+<body data-mode="present">
+
+<div class="deck">
+<div class="slide-wrapper">
+  <noscript>請啟用 JavaScript 以載入簡報頁面。</noscript>
+</div><!-- /.slide-wrapper -->
+</div><!-- /.deck -->
+
+<!-- ============================================================
+     UI Chrome — toolbar / hud / speaker note / help
+     ============================================================ -->
+
+<div class="toolbar">
+  <div class="toolbar__progress">
+    <div class="progress" id="progress-fill"></div>
+  </div>
+  <div class="toolbar__row">
+    <ol class="segments" id="segments-list" aria-label="Segments G0-G7"></ol>
+    <div class="toolbar__count">
+      <span id="slide-current" class="tnum">01</span>
+      <span class="toolbar__sep">/</span>
+      <span id="slide-total" class="tnum">00</span>
+    </div>
+  </div>
+</div>
+
+<div class="hud" id="hud" data-visible="false"></div>
+
+<aside class="speaker-note" id="speaker-note" data-visible="false">
+  <header class="speaker-note__head">
+    <strong id="speaker-title">Speaker note</strong>
+    <span class="speaker-note__hint">S 鍵切換 ｜ P 鍵 presenter</span>
+  </header>
+  <div id="speaker-body" class="speaker-note__body"></div>
+</aside>
+
+<div class="help-overlay" id="help-overlay" data-visible="false">
+  <div class="help-overlay__panel">
+    <h3>Keyboard reference</h3>
+    <table>
+      <tbody>
+        <tr><td><kbd>→</kbd> / <kbd>Space</kbd> / <kbd>PgDn</kbd></td><td>下一張</td></tr>
+        <tr><td><kbd>←</kbd> / <kbd>PgUp</kbd></td><td>上一張</td></tr>
+        <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>第一 / 最後一張</td></tr>
+        <tr><td><kbd>G</kbd> + 數字 + <kbd>Enter</kbd></td><td>跳到指定張</td></tr>
+        <tr><td><kbd>S</kbd></td><td>切換 speaker note</td></tr>
+        <tr><td><kbd>P</kbd></td><td>切換 presenter mode</td></tr>
+        <tr><td><kbd>D</kbd></td><td>切換 demo cue 為 live</td></tr>
+        <tr><td><kbd>F</kbd></td><td>切換 demo fallback</td></tr>
+        <tr><td><kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd></td><td>互動切 30s / 90s / 3min</td></tr>
+        <tr><td><kbd>?</kbd> / <kbd>H</kbd></td><td>本表</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>關閉 overlay</td></tr>
+      </tbody>
+    </table>
+    <p class="ink-muted">列印 / PDF：瀏覽器 Cmd+P → 「儲存為 PDF」。所有頁面會自動依 16:9 1920×1080 分頁。</p>
+  </div>
+</div>
+
+
+<script src="content/manifest.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>

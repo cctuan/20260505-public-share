@@ -1,0 +1,78 @@
+/* ==========================================================================
+   tokens.css — Design tokens (visual-director spec §2.1)
+   ========================================================================== */
+
+:root {
+  /* Background layers */
+  --bg-page:        #FAF7F2;
+  --bg-surface:     #FFFFFF;
+  --bg-muted:       #F1ECE3;
+  --bg-inverse:     #1E2230;
+
+  /* Ink (text) */
+  --ink-primary:    #1E2230;
+  --ink-secondary:  #475063;
+  --ink-muted:      #6B7280;
+  --ink-on-dark:    #FAF7F2;
+
+  /* Accent */
+  --accent-primary: #C75D3D;
+  --accent-soft:    #E8C7B5;
+
+  /* Semantic — v4.2 signal types */
+  --evidence:       #2E5E5C;
+  --evidence-soft:  #DCE9E7;
+  --warning:        #B5803A;
+  --warning-soft:   #F2E5C7;
+  --risk-high:      #B53A2D;
+  --risk-high-soft: #F2D6CE;
+  --risk-low:       #3F7A52;
+  --risk-low-soft:  #D5E5D9;
+  --demo:           #3F7A52;
+  --interaction:    #B5803A;
+  --interaction-soft:#F2E5C7;
+
+  /* Lines / shadows */
+  --border-soft:    #E5DFD2;
+  --border-strong:  #1E2230;
+  --shadow-card:    0 1px 0 rgba(30,34,48,0.04), 0 8px 24px -12px rgba(30,34,48,0.12);
+  --shadow-evidence:0 0 0 1px var(--evidence-soft), 0 8px 24px -12px rgba(46,94,92,0.18);
+
+  /* Spacing */
+  --slide-pad-x: 6rem;   /* 96px */
+  --slide-pad-y: 4rem;   /* 64px */
+  --gap-section: 2rem;   /* 32px */
+  --gap-block:   1rem;   /* 16px */
+
+  /* Radii */
+  --r-card:  12px;
+  --r-badge: 999px;
+  --r-cue:   8px;
+
+  /* Typography scale (rem assuming root font-size 16px) */
+  --fs-display:  6rem;     /* 96px */
+  --fs-h1:       4rem;     /* 64px */
+  --fs-h2:       2.75rem;  /* 44px */
+  --fs-h3:       2rem;     /* 32px */
+  --fs-lead:     1.75rem;  /* 28px */
+  --fs-body:     1.375rem; /* 22px */
+  --fs-caption:  1.125rem; /* 18px */
+  --fs-meta:     0.875rem; /* 14px */
+  --fs-mono-sm:  1rem;     /* 16px */
+
+  /* Font stacks */
+  --font-sans:  "Noto Sans TC", "Inter", "PingFang TC", "Heiti TC", system-ui, -apple-system, sans-serif;
+  --font-mono:  "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  --font-serif: "Newsreader", "Source Serif Pro", Georgia, serif;
+
+  /* Easing */
+  --ease-gentle: cubic-bezier(0.2, 0.0, 0.0, 1);
+}
+
+/* tabular numbers for metrics */
+.tnum,
+.metric,
+.timeline-bar,
+.progress {
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
