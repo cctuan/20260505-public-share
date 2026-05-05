@@ -30,7 +30,6 @@ window.slideDeckManifest = [
   "content/slides/slide-24.js",
   "content/slides/slide-25.js",
   "content/slides/slide-26.js",
-  "content/slides/slide-27.js",
   "content/slides/slide-28.js",
   "content/slides/slide-29.js",
   "content/slides/slide-30.js"

@@ -1,6 +1,73 @@
 window.registerSlide({
-  "title": "互動 ②：自動化機會探索",
-  "segment": "G6",
-  "html": "<div class=\"slide-padded layout-interaction-page slide-auto-opportunity\">\n    <header class=\"slide-head\">\n      <div class=\"title-eyebrow\">G6 · Interaction ②</div>\n      <h2 class=\"text-h1\">你現在最痛、<strong class=\"ink-accent\">最值得 AI 化</strong>的一段流程是什麼？</h2>\n      <p class=\"ink-muted\">現場可用 GPT 引導你問對問題，再產出一張自動化機會卡。</p>\n    </header>\n\n    <div class=\"interaction-page__cue\">\n      <span class=\"interaction-prompt__icon\">💬</span>\n      <strong>2 分鐘討論：</strong>\n      <span>先和旁邊的人講 1 分鐘；如果卡住，就用 GPT 幫你追問觸發、輸入、步驟、輸出與風險。</span>\n    </div>\n\n    <div class=\"layout-interaction-full__bottom interaction-page__template\" data-version=\"3min\">\n      <div class=\"interaction-template\">\n        <div class=\"interaction-template__head\">\n          <span class=\"interaction-prompt__icon\">💬</span>\n          <strong>互動 ② — 先找自動化機會：講給人聽，再交給 GPT 追問</strong>\n          <span class=\"interaction-template__time\" data-version-only=\"30s\">30s</span>\n          <span class=\"interaction-template__time\" data-version-only=\"90s\">90s</span>\n          <span class=\"interaction-template__time\" data-version-only=\"3min\">2 min</span>\n        </div>\n        <div class=\"interaction-template__rows\">\n          <div class=\"fill-line\"><span class=\"fill-line__label\">最痛的工作：</span><span class=\"fill-line__blank\"></span></div>\n          <div class=\"fill-line\"><span class=\"fill-line__label\">觸發時機：</span><span class=\"fill-line__blank\"></span></div>\n          <div class=\"fill-line\"><span class=\"fill-line__label\">輸入資料：</span><span class=\"fill-line__blank\"></span></div>\n          <div class=\"fill-line\"><span class=\"fill-line__label\">最後輸出：</span><span class=\"fill-line__blank\"></span></div>\n          <div class=\"fill-line fill-line--wide\"><span class=\"fill-line__label\">現在手動做的 3 步：</span><span class=\"fill-line__blank\">① ______ → ② ______ → ③ ______</span></div>\n          <div class=\"fill-line\"><span class=\"fill-line__label\">錯了會怎樣：</span><span class=\"fill-line__blank\"></span></div>\n          <div class=\"fill-line\"><span class=\"fill-line__label\">值得做因為：</span><span class=\"fill-line__chips\">高頻 / 高耗時 / 易錯 / 跨工具搬資料</span></div>\n          <div class=\"fill-line fill-line--wide\"><span class=\"fill-line__label\">第一版 AI 先幫：</span>\n            <span class=\"chip-row\">\n              <span class=\"chip chip--draft\">AI draft</span>\n              <span class=\"chip chip--check\">AI check</span>\n              <span class=\"chip chip--alert\">AI alert</span>\n              <span class=\"chip chip--automation\">automation</span>\n            </span>\n          </div>\n        </div>\n        <div class=\"interaction-template__foot\">口訣：人先說真痛點，GPT 幫你拆流程；先做 30% MVP，不急著全自動。</div>\n      </div>\n    </div>\n\n  </div>\n  <div class=\"slide-footer-bar\"></div>",
-  "notes": "**互動 ② 預設 2 分鐘討論 + GPT 輔助**：這頁先不要問「哪一步不能自動化」，而是先問：**你現在最痛、最值得 AI 化的一段流程是什麼？** 可以先兩人互講，再把流程丟給「自動化機會診斷 GPT」追問與整理。\n\n這個設計參考 Atlassian Team Playbook 的做法：先讓人帶自己的工作情境進來，再用 use case discovery 找 AI 可以 augment / automate 的位置。也符合 UiPath / Zapier / BPM 的共通準則：高頻、重複、跨工具搬資料、錯誤多、輸出可驗證，才是好的起點。\n\n步驟（2:00）：① 兩人互講 45s：最痛工作與手動 3 步 ② GPT 追問 45s：觸發、輸入、輸出、風險 ③ 選第一版 20s：draft / check / alert / automation ④ 講者收束 10s。\n\n講者主收束句：**不是先問能不能全自動；是先找到哪段流程值得開始。GPT 很適合幫你追問和整理，但第一版只要讓 AI 幫你省 30%、少出錯、留下可檢查輸出，就已經是好的自動化機會。**"
+  title: "互動 ②：自動化機會探索",
+  segment: "G6",
+  html: `<div class="slide-padded">
+    <header class="slide-head">
+      <div class="title-eyebrow">G6 · Interaction ② + Tonight first step</div>
+      <h2 class="text-h1">找一段最痛流程，<br/>寫成 <strong class="ink-accent">自動化機會卡</strong></h2>
+      <p class="text-lead ink-secondary">現場先用 GPT / LINE OA 幫你追問；今晚再用 20 分鐘把它整理成可檢查、可交給人的 30% MVP。</p>
+    </header>
+
+    <div class="opp-card-layout opp-card-layout--merged">
+      <div class="opp-flow" aria-label="自動化機會探索四步">
+        <article class="opp-phase" data-phase="1">
+          <div class="opp-phase__num">01 · Pick</div>
+          <h3>選一件重複工作</h3>
+          <p>找你每週都在做、跨工具搬資料、錯誤代價明確的一段流程。</p>
+          <div class="opp-phase__fields">例：詢價信 → 報價草稿；報名回覆 → 出席表</div>
+        </article>
+        <article class="opp-phase" data-phase="2">
+          <div class="opp-phase__num">02 · Diagnose</div>
+          <h3>讓 GPT 追問流程</h3>
+          <p>把痛點丟給診斷 workflow：觸發、輸入、手動步驟、輸出、失敗代價。</p>
+          <div class="opp-phase__fields">觸發 / 輸入 / 3 個人工步驟 / 最後輸出</div>
+        </article>
+        <article class="opp-phase opp-phase--guardrail" data-phase="3">
+          <div class="opp-phase__num">03 · Verify</div>
+          <h3>先定義怎麼檢查</h3>
+          <p>不要問 AI 準不準；先寫「我怎麼知道它錯了」。</p>
+          <div class="opp-phase__fields">檢查規則 / 失敗代價 / 需要留下的 log</div>
+        </article>
+        <article class="opp-phase opp-phase--mvp" data-phase="4">
+          <div class="opp-phase__num">04 · 30% MVP</div>
+          <h3>只做 draft / check / alert</h3>
+          <p>第一版不要全自動；人類核准後才送出或執行。</p>
+          <div class="opp-phase__fields">誰審 / 何時接手 / 什麼情況不自動執行</div>
+        </article>
+      </div>
+
+      <aside class="opp-takeaway opp-takeaway--links">
+        <div class="opp-takeaway__label">Try it now</div>
+        <div class="opp-takeaway__rule">
+          <span>第一步只有一件事</span>
+          <strong>用 20 分鐘，把一件工作寫成一張自動化機會卡。</strong>
+        </div>
+        <div class="opp-links">
+          <a class="opp-link-card" href="https://cctuan-n8n.hf.space/workflow/q73RHPDUdtCHOMmA" target="_blank" rel="noreferrer">
+            <span>Workflow</span>
+            <strong>調查需求的 n8n workflow</strong>
+            <em>追問流程、輸入、輸出與風險</em>
+          </a>
+          <a class="opp-link-card" href="https://line.me/R/ti/p/@457yaxyt" target="_blank" rel="noreferrer">
+            <span>LINE OA</span>
+            <strong>打開自動化機會診斷</strong>
+            <em>用手機直接開始對話</em>
+          </a>
+        </div>
+        <div class="opp-next-steps">
+          <div><strong>5 min</strong><span>圈一件重複工作</span></div>
+          <div><strong>7 min</strong><span>寫觸發、輸入、步驟、輸出</span></div>
+          <div><strong>5 min</strong><span>寫檢查規則與人審點</span></div>
+          <div><strong>3 min</strong><span>決定 draft / check / alert</span></div>
+        </div>
+        <div class="opp-takeaway__note">做完這張卡，再決定要不要找工具。</div>
+      </aside>
+    </div>
+  </div>
+  <div class="slide-footer-bar"></div>`,
+  notes: `這頁合併原本的互動 ② 與今晚第一步：先讓觀眾找到一段最痛、最值得 AI 化的流程，再把它整理成自動化機會卡。
+
+現場流程：① 兩人互講 45s：最痛工作與手動 3 步 ② 用 workflow / LINE OA 追問 45s：觸發、輸入、輸出、風險 ③ 選第一版 20s：draft / check / alert ④ 講者收束 10s。
+
+講者主收束句：**不是先問能不能全自動；是先找到哪段流程值得開始。第一版只要讓 AI 幫你省 30%、少出錯、留下可檢查輸出，就已經是好的自動化機會。**`
 });
